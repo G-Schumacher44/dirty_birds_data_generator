@@ -1,4 +1,4 @@
-<file name=0 path=/Users/garrettschumacher/Documents/git_repos/dirty_birds_data_generator/README.md><p align="center">
+<p align="center">
   <img src="img/dirty-birds-generator.png" width="1000"/>
   <br>
   <em>Palmer Penguins Data Generator + QA Framework</em>
@@ -322,4 +322,4 @@ Generative AI tools (Gemini 2.5-PRO, ChatGPT 4o - 4.1) were used throughout this
 
 ## 📦 Licensing
 
-This project is licensed under the [MIT License](LICENSE).</file>
+This project is licensed under the [MIT License](LICENSE).
